@@ -1,0 +1,86 @@
+Create a fully editable static website for a Brazilian gym called "Full Trainers".
+
+IMPORTANT:
+- The entire website content must be written in Brazilian Portuguese.
+- The code must be clean, organized, and fully editable (HTML, CSS, and optional JavaScript separated).
+- Use modern, responsive design (mobile-first).
+- The layout must be professional, strong, energetic, and fitness-focused.
+- Use black, dark gray, white, and red as the main color palette.
+- I will provide two logo images. Use them in the header and favicon area.
+
+STRUCTURE REQUIREMENTS:
+
+1) HEADER:
+- Fixed header with logo on the left.
+- Hamburger menu on mobile.
+- Navigation links:
+  - Início
+  - Sobre
+  - Estrutura
+  - Planos
+  - Contato
+- Smooth scrolling effect.
+
+2) HERO SECTION (MAIN SECTION):
+- Full-width slideshow (carousel).
+- Minimum 3 slides with gym/fitness placeholder images.
+- Overlay dark gradient for readability.
+- Main headline:
+  "Transforme seu corpo na Full Trainers"
+- Subheadline:
+  "Treinos personalizados, estrutura moderna e resultados reais."
+- Two main buttons:
+  - "Faça sua matrícula"
+  - "Fale no WhatsApp"
+
+3) ABOUT SECTION:
+- Title: "Sobre a Full Trainers"
+- Short paragraph describing the gym (editable text).
+- Image placeholder for gym interior.
+
+4) STRUCTURE / GALLERY SECTION:
+- Title: "Nossa Estrutura"
+- Responsive grid gallery with fitness images.
+- Hover effect on images.
+
+5) PLANS SECTION:
+- Title: "Nossos Planos"
+- 3 pricing cards:
+  - Plano Mensal
+  - Plano Trimestral
+  - Plano Anual
+- Each card must contain:
+  - Price (editable)
+  - Short description
+  - Button "Matricule-se"
+
+6) CONTACT SECTION:
+- Title: "Entre em Contato"
+- Short contact text.
+- Large WhatsApp button with icon.
+- The WhatsApp button must be easy to edit with phone number.
+- Also include Instagram placeholder.
+
+7) FOOTER:
+- Logo
+- Address placeholder
+- Phone placeholder
+- Copyright:
+  "© 2026 Full Trainers - Todos os direitos reservados."
+- Social icons
+
+TECHNICAL REQUIREMENTS:
+- Fully responsive.
+- Smooth animations.
+- Modern typography (Google Fonts).
+- SEO-friendly structure.
+- Well commented code.
+- Easy to change texts and images.
+- Use semantic HTML5.
+- Include meta tags for SEO and social preview.
+
+EXTRA:
+- Make the design conversion-focused.
+- The WhatsApp button must be visually strong.
+- Use subtle animation effects.
+- Ensure high performance and clean structure.
