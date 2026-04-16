@@ -109,7 +109,7 @@ const PLANS = [
    CONTACT CONFIG
    Edit phone number and Instagram handle here
    ========================================================= */
-const WHATSAPP_NUMBER = "5511999999999"; // Change to your number (country code + number, no spaces)
+const WHATSAPP_NUMBER = "5512991307272"; // Change to your number (country code + number, no spaces)
 const INSTAGRAM_HANDLE = "fulltrainers"; // Change to your Instagram handle
 const WHATSAPP_MESSAGE = encodeURIComponent("Olá! Gostaria de saber mais sobre os planos da Full Trainers.");
 
