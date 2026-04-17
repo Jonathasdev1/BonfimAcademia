@@ -889,7 +889,7 @@ export default function App() {
                   </svg>
                 ),
                 title: "Endereço",
-                text: "Rua Exemplo, 123\nSão Paulo - SP",
+                text: "Av. Ricciotti Paolicchi, 170\nBairro Bonfim, Taubaté - São Paulo - SP",
               },
               {
                 icon: (
@@ -898,7 +898,7 @@ export default function App() {
                   </svg>
                 ),
                 title: "Telefone",
-                text: "(11) 99999-9999",
+                text: "(12) 983207512",
               },
               {
                 icon: (
@@ -908,7 +908,7 @@ export default function App() {
                   </svg>
                 ),
                 title: "Horário",
-                text: "Seg–Sex: 6h–22h\nSáb: 8h–18h",
+                text: "Seg–Sex: 5h45–23h\nSáb: 8h–13h",
               },
             ].map((item) => (
               <div key={item.title} style={{ textAlign: "center" }}>
